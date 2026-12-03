@@ -149,6 +149,18 @@ body {
     background-color: #333;
 }
 
+.download-button.tertiary {
+    background-color: transparent;
+    color: #333;
+    border: 1px solid #c6c3b2;
+}
+.download-button.tertiary:hover {
+    background-color: #f2f1ed;
+}
+.download-button.tertiary:active {
+    background-color: #f2f1ed;
+}
+
 /* Fixed page-version badge at the top center of the viewport. */
 .page-label {
     position: fixed;

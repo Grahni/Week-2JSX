@@ -72,6 +72,19 @@
                     'Maximum context windows',
                 ],
                 buttonText: 'Get Pro',
+                buttonVariant: 'tertiary',
+            };
+            const plans = {
+                title: 'Enterprise',
+                price: '$100/mo.',
+                includesText: 'Everything in Pro, plus:',
+                features: [
+                        'Dedicated support',
+                        'Custom integrations',
+                        'Advanced analytics',
+                        'Priority feature requests',
+                ],
+                buttonText: 'Contact Sales',
                 buttonVariant: 'primary',
             };
 
@@ -84,9 +97,11 @@
                         {/* This is the same as writing: title="Hobby" price="Free" includesText="Includes:" etc. */}
                         <PricingCard {...hobbyPlan} />
                         <PricingCard {...proPlan} />
+                        <PricingCard {...plans} />  
                     </div>
                 </>
             );
+                    
         }
 
         // This tells React to render our App component into the <div id="root"> element
